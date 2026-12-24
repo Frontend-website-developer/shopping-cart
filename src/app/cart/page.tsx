@@ -78,6 +78,9 @@ export default function CartPage() {
                   dispatch(
                     setQuantity({
                       productId: item.productId,
+                      productName: item.product.Title,
+                      productImage: item.product.Image[0],
+                      price: item.product.Price,
                       size: item.size,
                       quantity: item.quantity - 1,
                     }),
@@ -96,6 +99,9 @@ export default function CartPage() {
                   dispatch(
                     setQuantity({
                       productId: item.productId,
+                      productName: item.product.Title,
+                      productImage: item.product.Image[0],
+                      price: item.product.Price,
                       size: item.size,
                       quantity: item.quantity + 1,
                     }),

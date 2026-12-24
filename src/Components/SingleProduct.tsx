@@ -4,7 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { useState } from "react";
 import { Products } from "../Data/Products";
-import { addToCart } from "../store/cartSlice";
+import { addToCart, openCart } from "../store/cartSlice";
 import { useAppDispatch } from "../store/hooks";
 
 const CURRENCY = "PKR"
@@ -17,6 +17,7 @@ const SingleProduct = ({ id }: { id: string }) => {
     const [selectedSize, setSelectedSize] = useState<string | null>(null)
     const [qty, setQty] = useState(1)
     const [addedToCart, setAddedToCart] = useState(false)
+    const [isCartOpen, setIsCartOpen] = useState(false)
 
     if (!product) {
         return (
@@ -40,8 +41,10 @@ const SingleProduct = ({ id }: { id: string }) => {
             alert("Please select a size")
             return
         }
-        dispatch(addToCart({ productId: product.id, productImage: product.Image[0], productName: product.Title, size: selectedSize, quantity: qty }))
-        setAddedToCart(true)
+        dispatch(addToCart({ productId: product.id, productImage: product.Image[0], productName: product.Title, price: product.Price, size: selectedSize, quantity: qty }))
+        setAddedToCart(true);
+        setIsCartOpen(true);
+        dispatch(openCart());
     }
 
     return (
