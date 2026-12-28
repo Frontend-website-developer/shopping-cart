@@ -7,14 +7,17 @@ export type CartItem = {
   productImage: string;
   size: string;
   quantity: number;
+  price: number;
 };
 
 type CartState = {
   items: CartItem[];
+  isCartOpen: boolean;
 };
 
 const initialState: CartState = {
   items: [],
+  isCartOpen: false,
 };
 
 const cartSlice = createSlice({
@@ -23,9 +26,9 @@ const cartSlice = createSlice({
   reducers: {
     addToCart(
       state,
-      action: PayloadAction<{ productId: number; productName: string; productImage: string; size:  string; quantity: number }>,
+      action: PayloadAction<{ productId: number; productName: string; productImage: string; price: number; size:  string; quantity: number }>,
     ) {
-      const { productId, productName, productImage, size, quantity } = action.payload;
+      const { productId, productName, productImage, price, size, quantity } = action.payload;
       const product = Products.find((item) => item.id === productId);
 
       if (!product || !product.Sizes.includes(size) || product.Quantity <= 0) {
@@ -43,7 +46,7 @@ const cartSlice = createSlice({
           existingItem.quantity + addedQuantity,
         );
       } else {
-        state.items.push({ productId, productName, productImage, size, quantity: addedQuantity });
+        state.items.push({ productId, productName, productImage, price, size, quantity: addedQuantity });
       }
     },
     setCart(state, action: PayloadAction<CartItem[]>) {
@@ -51,9 +54,9 @@ const cartSlice = createSlice({
     },
     setQuantity(
       state,
-      action: PayloadAction<{ productId: number; productName: string; productImage: string; size: string; quantity: number }>,
+      action: PayloadAction<{ productId: number; productName: string; productImage: string; price: number; size: string; quantity: number }>,
     ) {
-      const { productId, productName, productImage, size, quantity } = action.payload;
+      const { productId, productName, productImage, price, size, quantity } = action.payload;
       const product = Products.find((item) => item.id === productId);
       const item = state.items.find(
         (cartItem) => cartItem.productId === productId && cartItem.size === size,
@@ -78,9 +81,15 @@ const cartSlice = createSlice({
     clearCart(state) {
       state.items = [];
     },
+    openCart(state) {
+      state.isCartOpen = true;
+    },
+    closeCart(state) {
+      state.isCartOpen = false;
+    }
   },
 });
 
-export const { addToCart, setCart, setQuantity, removeFromCart, clearCart } =
+export const { addToCart, setCart, setQuantity, removeFromCart, clearCart, openCart, closeCart } =
   cartSlice.actions;
 export default cartSlice.reducer;

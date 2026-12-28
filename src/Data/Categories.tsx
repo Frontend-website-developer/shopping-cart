@@ -8,27 +8,31 @@ type Categories = {
 const Categories : Categories[] = [
     {
         id: 1,
-        Title: "Ready to Wear",
+        Title: "Stitched",
         Description: "Ready to wear dresses and outfits for women",
-        Image: '/readytowear.webp'
+        Image: '/readytowear.webp',
+        slug: 'stitched'
     },
     {
         id: 2,
-        Title: "Formal & Bridal",
+        Title: "Unstitched",
         Description: "Elegant dresses and outfits for special occasions",
-        Image: '/formalbridal.webp'
+        Image: '/formalbridal.webp',
+        slug: 'unstitched'
     },
     {
         id: 3,
-        Title: "Made for You",
+        Title: "New Arrivals",
         Description: "Custom-made clothing and accessories",
-        Image: '/madeforyou.webp'
+        Image: '/madeforyou.webp',
+        slug: 'newarrivals'
     },
     {
         id: 4,
         Title: "Separates",
         Description: "Fashion accessories for all genders",
-        Image: '/separates.webp'
+        Image: '/separates.webp',
+        slug: 'separates'
     }
 ]
 

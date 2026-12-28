@@ -16,40 +16,67 @@ const Products : Product[] = [
         Description: "Size large 23 chest, Length 54",
         Price: 7000,
         Quantity: 12,
-        Category: "Kani Pashmina",
+        Category: "Stitched",
         Sizes: ["L"],
         Image: ["/kani-pashmina-1.jpeg", "/kani-pashmina-2.jpeg"]
     },
     {
         id: 2,
-        Title: "Elegant Chiffon Party Wear",
-        Description: "Flowy chiffon outfit with intricate sequin and thread work on the front panel. Paired with a net dupatta and silk trousers. Designed to make you stand out at weddings, dholkis and evening events.",
-        Price: 45,
-        Quantity: 5,
-        Category: "Party Wear",
-        Sizes: ["S", "M", "L"],
-        Image: ["/ecommerce-1.jpg", "/ecommerce-1.jpg", "/ecommerce-1.jpg"]
+        Title: "Fine Kani Pashmina Long Kaftan",
+        Description: "Size large 23 chest, Length 54",
+        Price: 7000,
+        Quantity: 12,
+        Category: "Stitched",
+        Sizes: ["L"],
+        Image: ["/kani-pashmina-1.jpeg", "/kani-pashmina-2.jpeg"]
     },
     {
         id: 3,
-        Title: "Classic Cotton Kurti",
-        Description: "Everyday comfort meets style in this pure cotton kurti with a minimal block print. Relaxed fit, side slits and three-quarter sleeves make it ideal for work, university or a day out. Easy to wash and care for.",
-        Price: 18,
-        Quantity: 25,
-        Category: "Casual",
-        Sizes: ["XS", "S", "M", "L", "XL"],
-        Image: ["/ecommerce-1.jpg", "/ecommerce-1.jpg", "/ecommerce-1.jpg"]
+        Title: "Fine Kani Pashmina Long Kaftan",
+        Description: "Size large 23 chest, Length 54",
+        Price: 7000,
+        Quantity: 12,
+        Category: "Stitched",
+        Sizes: ["L"],
+        Image: ["/kani-pashmina-1.jpeg", "/kani-pashmina-2.jpeg"]
     },
     {
         id: 4,
-        Title: "Velvet Winter Shawl Suit",
-        Description: "Rich velvet shirt with gold tilla embroidery, paired with a warm woven shawl and matching trousers. Keeps you cozy while looking graceful at winter functions. Limited stock available.",
-        Price: 60,
-        Quantity: 0,
-        Category: "Winter",
-        Sizes: ["M", "L", "XL"],
-        Image: ["/ecommerce-1.jpg", "/ecommerce-1.jpg", "/ecommerce-1.jpg"]
+        Title: "Fine Kani Pashmina Long Kaftan",
+        Description: "Size large 23 chest, Length 54",
+        Price: 7000,
+        Quantity: 12,
+        Category: "Stitched",
+        Sizes: ["L"],
+        Image: ["/kani-pashmina-1.jpeg", "/kani-pashmina-2.jpeg"]
     },
+    {
+        id: 5,
+        Title: "Original Dupatta with Premium Lace Work – Gotta, Velvet & Coin/Kinari Lace",
+        Description: `Original Dupatta Collection 
+Add a touch of luxury and tradition to your look with our beautifully handcrafted dupatta. Each piece is designed with premium detailing and exquisite lace finishes — a true blend of elegance and craftsmanship.
+
+Details:
+ Fabric: High-quality original dupatta fabric
+ Lace Options:
+
+Gotta Lace
+
+Velvet Lace
+
+Coin 🪙 / Kinari Lace
+Price: Rs. 5,500 only
+Delivery Time: 4–6 Days
+ Perfect for festive wear, weddings, and formal occasions
+
+🪸 Style it with your favorite outfit and make every occasion special!`,
+
+Price: 5000,
+Quantity: 10,
+Category: "Unstitched",
+Sizes: [],
+Image: ["/original-dupatta-with-premium-lace-work.webp"]
+    }
 ]
 
 
