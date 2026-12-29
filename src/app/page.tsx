@@ -21,7 +21,7 @@ export default function HomePage() {
           <h2>New Arrivals</h2>
           <div className="grid grid-cols-2 md:grid md:grid-cols-4 gap-4">
             {Products.map((item) => (
-              <ProductCard type={item.id} product={item} />
+              <ProductCard key={item.id} product={item} />
             ))}
           </div>
         </div>

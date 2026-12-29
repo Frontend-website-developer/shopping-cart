@@ -1,8 +1,9 @@
+import { Suspense } from "react";
 import { notFound } from "next/navigation";
 import { Products } from "../../../Data/Products";
 import ProductCard from "@/Components/ProductCard";
 
-export default async function CategoryPage({
+async function CategoryContent({
     params,
 }: {
     params: Promise<{ slug: string }>;
@@ -27,5 +28,18 @@ export default async function CategoryPage({
             ))}
             </div>
         </div>
+    );
+}
+
+
+export default function CategoryPage({
+    params,
+}: {
+    params: Promise<{ slug: string }>;
+}) {
+    return (
+        <Suspense fallback={<p>Loading category...</p>}>
+            <CategoryContent params={params} />
+        </Suspense>
     );
 }
