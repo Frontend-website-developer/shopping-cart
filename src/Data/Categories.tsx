@@ -2,7 +2,8 @@ type Categories = {
     id: number,
     Title: string,
     Description: string,
-    Image: string
+    Image: string,
+    slug: string
 }
 
 const Categories : Categories[] = [
